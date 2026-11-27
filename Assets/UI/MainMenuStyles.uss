@@ -1,0 +1,68 @@
+.menu-root {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(28, 36, 32);
+}
+
+.menu-title {
+    font-size: 48px;
+    color: rgb(232, 214, 170);
+    -unity-font-style: bold;
+    margin-bottom: 36px;
+    -unity-text-align: middle-center;
+}
+
+.menu-button-column {
+    align-items: stretch;
+    width: 280px;
+}
+
+.menu-button {
+    height: 48px;
+    margin-bottom: 12px;
+    font-size: 20px;
+    color: rgb(40, 32, 24);
+    background-color: rgb(214, 186, 130);
+    border-width: 2px;
+    border-color: rgb(120, 90, 48);
+    border-radius: 4px;
+}
+
+.menu-button:hover {
+    background-color: rgb(232, 208, 156);
+}
+
+.menu-button:active {
+    background-color: rgb(180, 150, 96);
+}
+
+.settings-panel {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(18, 24, 20, 0.92);
+}
+
+.settings-panel--hidden {
+    display: none;
+}
+
+.settings-title {
+    font-size: 36px;
+    color: rgb(232, 214, 170);
+    margin-bottom: 16px;
+}
+
+.settings-hint {
+    font-size: 16px;
+    color: rgb(180, 170, 150);
+    margin-bottom: 24px;
+    max-width: 360px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
