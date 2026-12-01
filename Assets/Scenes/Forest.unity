@@ -567,7 +567,7 @@ Transform:
   m_GameObject: {fileID: 908537860}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: 0}
+  m_LocalPosition: {x: 0, y: 1, z: -40.04}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -729,7 +729,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3.0771, y: 3.0771, z: 3.0771}
+  m_LocalScale: {x: 11.31819, y: 11.31819, z: 11.31819}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1032,6 +1032,8 @@ MonoBehaviour:
   target: {fileID: 908537861}
   targetOffset: {x: 0, y: 1.6, z: 0}
   distance: 4
+  sprintDistance: 5.5
+  distanceLerpSpeed: 8
   mouseSensitivity: 0.15
   minPitch: -30
   maxPitch: 70
