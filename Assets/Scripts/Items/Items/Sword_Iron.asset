@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b28fc5dca18dbb24595ed521236f8263, type: 3}
   m_Name: Sword_Iron
   m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
-  id: 
-  displayName: 
+  id: 1
+  displayName: Common Iron
   type: 0
   icon: {fileID: 0}
   worldPrefab: {fileID: 0}
